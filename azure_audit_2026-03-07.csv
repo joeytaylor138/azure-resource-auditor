@@ -1,0 +1,6 @@
+Resource Type,Resource Name,Resource Group,Check,Status,Severity
+Storage Account,jtaccountstorage,rg-webapp-dev,Public Blob Access,PASS,OK
+Storage Account,jtaccountstorage,rg-webapp-dev,HTTPS Only,PASS,OK
+Storage Account,jtaccountstorage,rg-webapp-dev,Minimum TLS Version,PASS - TLS1_2,OK
+Resource Group,rg-webapp-dev,rg-webapp-dev,Tags Applied,FAIL - No tags applied,Low
+Resource Group,rg-webapp-prod,rg-webapp-prod,Tags Applied,FAIL - No tags applied,Low
